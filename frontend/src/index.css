@@ -1,3 +1,27 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root{
+	--bg-dark: #1e1e2f;
+	--bg-sidebar: #151521;
+	--accent-orange: #FF6B35;
+	--accent-green: #3ACF91;
+	--muted-1: #666666;
+	--muted-2: #888888;
+	--muted-3: #999999;
+	--card: #222233;
+}
+
+html,body,#root{height:100%;}
+
+.map-bg{
+	background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent 60%);
+	background-color: rgba(30,30,47,0.6);
+}
+
+.heat-point{transition: transform 0.18s ease, opacity 0.18s ease}
+.heat-point:hover{transform: scale(1.08); opacity:0.95}
+
+.scrollbar-thin::-webkit-scrollbar{height:6px;width:6px}
+.scrollbar-thin::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.08);border-radius:6px}
